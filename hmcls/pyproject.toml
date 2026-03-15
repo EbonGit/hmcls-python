@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "pybind11>=2.12", "numpy>=1.24"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hmcls"
+version = "0.1.0"
+description = "Fast reader for .hmcls multichannel signal files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Jad Rabhi", email = "jad.rabhi@hmcls.com" }
+]
+keywords = ["hmcls", "signal", "multichannel", "eeg", "binary", "numpy"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/EbonGit/hmcls-python"
+Repository = "https://github.com/EbonGit/hmcls-python"
+Documentation = "https://github.com/EbonGit/hmcls-python#readme"
